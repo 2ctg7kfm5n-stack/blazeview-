@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Progress Summary – Kayla Brown – Valdosta State University</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fff;
+    }
+
+    /* Top gray bar */
+    .topbar {
+        background: #f3f3f3;
+        color: #000;
+        padding: 8px 16px;
+        font-size: 14px;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    /* BlazeVIEW red header */
+    header {
+        background: #b60000;
+        color: white;
+        padding: 16px;
+        font-size: 22px;
+        font-weight: bold;
+        display: flex;
+        align-items: center;
+    }
+
+    header img {
+        height: 36px;
+        margin-right: 10px;
+    }
+
+    /* Subnav bar */
+    .subnav {
+        display: flex;
+        gap: 20px;
+        padding: 10px 16px;
+        font-size: 14px;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .subnav div {
+        cursor: pointer;
+    }
+
+    /* User box */
+    .userbox {
+        padding: 16px;
+        border-bottom: 1px solid #ddd;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .userbox .photo {
+        width: 40px;
+        height: 40px;
+        background: #ddd;
+        border-radius: 50%;
+    }
+
+    .course {
+        padding: 18px 16px;
+        border-bottom: 1px solid #e6e6e6;
+        display: flex;
+        justify-content: space-between;
+        font-size: 16px;
+    }
+
+    .course .title {
+        font-weight: bold;
+        font-size: 16px;
+    }
+
+    .course .term {
+        font-size: 13px;
+        color: gray;
+    }
+
+    .grade {
+        font-size: 15px;
+        padding: 4px 10px;
+        background: #f1f1f1;
+        border-radius: 6px;
+        font-weight: bold;
+        min-width: 60px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    <div>Pulldown • 9:55 AM • Sat Nov 29</div>
+    <div>4%</div>
+</div>
+
+<header>
+    BlazeVIEW
+</header>
+
+<div class="subnav">
+    <div>11/29/2025</div>
+    <div>GALILEO</div>
+    <div>Locker</div>
+    <div>Support</div>
+    <div>Library</div>
+    <div>More</div>
+</div>
+
+<div class="userbox">
+    <div class="photo"></div>
+    <div>
+        <strong>Brown, Kayla</strong><br>
+        makaylabrown
+    </div>
+</div>
+
+<!-- COURSE LIST -->
+<div class="course">
+    <div>
+        <div class="title">Elementary Statistics Section F</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">93.2%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Intro to Sociology Section B</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">87.92%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Intro to Sociology Section E</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">90.55%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Odum Library 101</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">82.03%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Organismal Biology Lab Section D</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">87.93%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Organismal Biology XLS Group 083</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">92.11%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">United States History to 1865 Section D</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">83.23%</div>
+</div>
+
+<div class="course">
+    <div>
+        <div class="title">Women in the Visual Arts Section D</div>
+        <div class="term">Fall 2025</div>
+    </div>
+    <div class="grade">82.44%</div>
+</div>
+
+</body>
+</html>
